@@ -1,0 +1,6 @@
+{
+  "name": "Jivantika Diagnostic Clinic",
+  "description": "Women's healthcare, gynaecological consultation with Dr. Swagatika Panda Pal, and diagnostic services in Purbalok, Mukundapur, Kolkata.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
